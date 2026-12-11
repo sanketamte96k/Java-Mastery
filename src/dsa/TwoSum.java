@@ -28,7 +28,7 @@ public class TwoSum {
                 map.put(arr[i], i);
             }
 
-            System.out.println("No solution found");
+            System.out.println("Solution not found");
         }
     }
 
