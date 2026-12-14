@@ -66,7 +66,7 @@ public class ThreeSum {
 
         List<List<Integer>> result = threeSum(nums);
 
-        System.out.println("Unique Triplets:");
+        System.out.println(" The Unique Triplets are:");
 
         for (List<Integer> triplet : result) {
             System.out.println(triplet);
